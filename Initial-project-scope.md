@@ -16,6 +16,10 @@ A tool that:
 * Helps me learn better and have a deeper understanding of my interests, thinking and improving my mental models and seeing where a piece of knowledge sits among the universe.
 * Stores personal and sensitive documents privately
 
+**How do you currently manage information in you life?**
+
+I use text files and put it on my desktop for quick notes, I send text messages to myself, I use browser bookmarks and Raindrop extension to save sites and I use Notion for more detailed ideas and study notes.
+
 **What do you do for a living?**
 
 I'm a software engineer and designer
