@@ -5,7 +5,7 @@ This project is being built following [Basecamp's Getting Real philosophy](https
 
 ## Project motivation
 
-As a knowledge worker and hobbyist (designer, engineer, maybe writer), I need to manage information to transform it into knowledge, insight and new ideas, but existing tools don't fit on how I think, work and organize myself.
+As a knowledge worker and hobbyist (designer, engineer, maybe writer), I need to manage information to transform it into knowledge, insight and new ideas, but existing tools don't fit on how I think, work and organize myself, so I decided to build one.
 
 **The goal here is to develop a tool that:**
 
