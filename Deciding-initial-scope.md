@@ -58,7 +58,7 @@ I rewrote the user's problems into problem statements and added their expectatio
 3. When I want to find some piece of information I have to check a lot of apps because I don't know where it is stored.
 4. My project ideas are not developed and iterated over time.
 5. I am worried because my personal documents are stored at different applications owned by companies with a history of gathering user data without consent.
-6. Empowers me to merge ideas, thoughts and concepts to generate various creative outputs such as writing, new concepts, business ideas, etc.
-7. Helps me learn better and have a deeper understanding of my interests, thinking and improving my mental models and seeing where a piece of knowledge sits among the universe.
+6. I want a tool that empowers me to merge ideas, thoughts and concepts to generate various creative outputs such as writing, new concepts, business ideas, etc.
+7. I want a tool that helps me learn better and have a deeper understanding of my interests, thinking and improving my mental models and seeing where a piece of knowledge sits among the universe.
 
 Notice that each one has an id, that is because they will be referenced later in the process.
