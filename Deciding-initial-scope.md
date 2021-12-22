@@ -51,12 +51,14 @@ I have tried many tools, some offer great features but eventually I find that th
 
 # Defining problems
 
-I rewrote the user's problems into problem statements, this makes it easier to understand and come up with solutions:
+I rewrote the user's problems into problem statements and added their expectations from an app like ours, this makes it easier to understand and come up with solutions:
 
 1. I feel anxious because I fear not saving information that I think could be useful in the future and end up needing it.
 2. Categorizing and organizing things make me feel mentally exhausted and drains my energy.
 3. When I want to find some piece of information I have to check a lot of apps because I don't know where it is stored.
 4. My project ideas are not developed and iterated over time.
 5. I am worried because my personal documents are stored at different applications owned by companies with a history of gathering user data without consent.
+6. Empowers me to merge ideas, thoughts and concepts to generate various creative outputs such as writing, new concepts, business ideas, etc.
+7. Helps me learn better and have a deeper understanding of my interests, thinking and improving my mental models and seeing where a piece of knowledge sits among the universe.
 
 Notice that each one has an id, that is because they will be referenced later in the process.
