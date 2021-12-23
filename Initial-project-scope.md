@@ -2,9 +2,9 @@
 
 For now, I am the user, but this does not mean it is easy to know what your problems are, so I applied the same technique to "Ike the user" that I would apply to any other candidates.
 
-## What? Why? How?
+## 5W1H
 
-As the name of the technique tells, we define a series of questions using these three keyworkds to investigate and know more about the users.
+As the name of the technique tells, we define a series of questions using the keyworkds "What, When, Who, Why, Where, How" to investigate and know more about the users and the domain of the problem.
 
 **What do you expect form an information management platform?**
 
@@ -19,6 +19,10 @@ A tool that:
 **How do you currently manage information in you life?**
 
 I use text files and put it on my desktop for quick notes, I send text messages to myself, I use browser bookmarks and Raindrop extension to save sites and I use Notion for more detailed ideas and study notes.
+
+**What type of information do you store?**
+
+Web links, articles to read, movies to watch, books, movies, thoughts, study notes, documents, pictures, drawings, mind-maps, user flows, algorithms, etc.
 
 **What do you do for a living?**
 
